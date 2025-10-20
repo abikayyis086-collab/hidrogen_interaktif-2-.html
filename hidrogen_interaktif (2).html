@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>🌍 Unsur Kimia: Hidrogen (H) — Achmad Kayyis Habibulah</title>
+  <meta name="description" content="Halaman interaktif tentang unsur Hidrogen (H). Dibuat oleh Achmad Kayyis Habibulah | Kelas X-F | MAN 2 Kota Malang." />
+  <style>
+    :root{--bg:#06070a;--card:#0f1720;--muted:#94a3b8;--accent:#60a5fa;--accent2:#7dd3fc;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--fg,#e6eef8)}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#02040a 0%, #071025 60%);-webkit-font-smoothing:antialiased}
+    header{padding:26px 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#021114;box-shadow:0 8px 30px rgba(6,22,30,0.6)}
+    h1{margin:0;font-size:20px}
+    nav{display:flex;gap:10px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:14px}
+    nav a:hover{background:var(--glass);color:var(--fg)}
+
+    main{max-width:1100px;margin:12px auto;padding:18px;display:grid;grid-template-columns:360px 1fr;gap:20px}
+    .card{background:linear-gradient(180deg,var(--card),#071427);border:1px solid rgba(255,255,255,0.03);padding:16px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+
+    .atom-vis{display:flex;flex-direction:column;gap:12px;align-items:center}
+    .sphere{width:100%;height:260px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 20%, rgba(96,165,250,0.06), transparent 20%), linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+    .nucleus{text-align:center}
+    .nucleus .A{font-size:34px;font-weight:800}
+    .nucleus .Z{color:var(--muted);font-size:13px;margin-top:4px}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+    .stat{background:rgba(255,255,255,0.02);padding:8px;border-radius:8px;text-align:center}
+    .btns{display:flex;gap:8px;width:100%}
+    .btn{flex:1;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--fg);cursor:pointer}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#041214;border:none}
+
+    .title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    h2{margin:0;color:var(--accent)}
+    dl{display:grid;grid-template-columns:180px 1fr;gap:8px 16px;margin-top:8px}
+    dt{color:var(--muted);font-size:14px}
+    dd{margin:0;font-weight:700}
+
+    .section{margin-top:14px}
+    .examples{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .example{background:linear-gradient(180deg,#071427,#041018);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .example h4{margin:0 0 6px 0}
+    .example p{margin:0;color:var(--muted);font-size:13px}
+
+    .media-grid{display:grid;grid-template-columns:1fr 360px;gap:12px;align-items:start}
+    .media-card{background:linear-gradient(180deg,#081827,#041018);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .media-card img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+    .media-card .caption{color:var(--muted);font-size:13px;margin-top:8px}
+
+    video{width:100%;border-radius:12px;margin-top:10px;box-shadow:0 4px 20px rgba(0,0,0,0.5)}
+
+    footer{max-width:1100px;margin:20px auto;padding:14px;text-align:right;color:var(--muted);font-size:13px}
+    @media (max-width:980px){main{grid-template-columns:1fr;padding:12px}.media-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}}
+    .fadeIn{animation:fadeIn 700ms ease both}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <h1>🌍 Unsur Kimia: Hidrogen (H)</h1>
+        <div style="color:var(--muted);font-size:13px">Achmad Kayyis Habibulah — Kelas X-F | MAN 2 Kota Malang</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#info">Tentang</a>
+      <a href="#gambar">Gambar</a>
+      <a href="#video">Video</a>
+      <a href="#penggunaan">Penggunaan</a>
+      <a href="#sumber">Sumber</a>
+    </nav>
+  </header>
+
+  <main>
+    <aside class="card atom-vis fadeIn">
+      <div class="sphere">
+        <svg viewBox="0 0 300 300" width="100%" height="100%">
+          <g transform="translate(150,150)">
+            <circle r="26" fill="#60a5fa" opacity="0.12"></circle>
+            <circle r="18" fill="#ffffff"></circle>
+            <circle cx="80" cy="0" r="6" fill="#7dd3fc"></circle>
+          </g>
+        </svg>
+      </div>
+      <div class="nucleus">
+        <div class="A">1</div>
+        <div class="Z">Z = 1 · H</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">Simbol<br><strong>H</strong></div>
+        <div class="stat">Nomor Atom<br><strong>1</strong></div>
+        <div class="stat">Massa Atom<br><strong>1.008</strong></div>
+        <div class="stat">Konfigurasi<br><strong>1s¹</strong></div>
+      </div>
+
+      <div class="btns" style="margin-top:10px">
+        <button class="btn" id="btn-copy">Salin Ringkasan</button>
+        <button class="btn primary" id="btn-download">Unduh Halaman</button>
+      </div>
+    </aside>
+
+    <section class="card fadeIn" id="info">
+      <div class="title"><h2>Informasi & Sifat Periodik</h2></div>
+      <dl>
+        <dt>Golongan</dt><dd>1 (Gas non-logam)</dd>
+        <dt>Periode</dt><dd>1</dd>
+        <dt>Sifat</dt><dd>Non-logam (gas diatomik di kondisi standar)</dd>
+        <dt>Jari-jari atom (kovenan)</dt><dd>~31 pm</dd>
+        <dt>Energi ionisasi</dt><dd>13.5984 eV</dd>
+        <dt>Afinitas elektron</dt><dd>0.7542 eV</dd>
+        <dt>Keelektronegatifan</dt><dd>2.20 (Pauling)</dd>
+      </dl>
+
+      <div class="section" id="penggunaan">
+        <h3>Contoh penggunaan dalam kehidupan sehari-hari</h3>
+        <div class="examples">
+          <div class="example">
+            <h4>Gas Hidrogen (H₂) — Bahan bakar</h4>
+            <p>Hidrogen sebagai bahan bakar untuk sel bahan bakar — menghasilkan air saat bereaksi.</p>
+          </div>
+          <div class="example">
+            <h4>Air (H₂O)</h4>
+            <p>Hidrogen merupakan bagian utama air, penting untuk semua kehidupan.</p>
+          </div>
+          <div class="example">
+            <h4>Industri (amoniak, proses Haber)</h4>
+            <p>Hidrogen digunakan untuk sintesis amoniak (pupuk) melalui proses industri.</p>
+          </div>
+          <div class="example">
+            <h4>Pelumas & reduktor</h4>
+            <p>Gas hidrogen digunakan sebagai reduktor dalam beberapa proses metalurgi.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3 id="gambar">Gambar ilustratif: Molekul Hidrogen & Sel Bahan Bakar</h3>
+        <div class="media-grid">
+          <div class="media-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/H2-eV.png" alt="Molekul H2">
+            <div class="caption">Struktur molekul H₂ — dua atom hidrogen berikatan kovalen.</div>
+          </div>
+          <div class="media-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Fuel_cell_scheme.png" alt="Sel bahan bakar hidrogen">
+            <div class="caption">Skema sederhana sel bahan bakar hidrogen (sumber: Wikipedia Commons).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card fadeIn" id="video">
+      <h3>Video edukatif: Penjelasan tentang Hidrogen oleh @fayy.ed</h3>
+      <video controls poster="https://upload.wikimedia.org/wikipedia/commons/8/8b/H2-eV.png">
+        <source src="ssstik.io_@fayy.ed_1760938901556.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video HTML5.
+      </video>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>🌍 Dibuat oleh <strong>Achmad Kayyis Habibulah</strong> | Kelas X-F | MAN 2 Kota Malang | © 2025</div>
+  </footer>
+
+  <script>
+    const data = {name:'Hidrogen',symbol:'H',Z:1,A:1.008,config:'1s¹',group:1,period:1,props:{type:'Non-logam (gas diatomik)',radius:31,ion:13.5984,aff:0.7542,en:2.20}};
+    document.getElementById('btn-copy').addEventListener('click', async ()=>{
+      const txt = `Unsur: ${data.name} (${data.symbol})\nA = ${data.A}\nZ = ${data.Z}\nKonfigurasi elektron = ${data.config}\nGolongan = ${data.group}\nPeriode = ${data.period}\n\nSifat:\n- ${data.props.type}\n- Jari-jari atom: ${data.props.radius} pm\n- Energi ionisasi: ${data.props.ion} eV\n- Afinitas elektron: ${data.props.aff} eV\n- Keelektronegatifan: ${data.props.en} (Pauling)`;
+      try{ await navigator.clipboard.writeText(txt); alert('Ringkasan disalin ke clipboard.'); } catch(e){ prompt('Salin manual teks berikut:', txt); }
+    });
+
+    document.getElementById('btn-download').addEventListener('click', ()=>{
+      const html = '<!doctype html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([html],{type:'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'hidrogen_index.html'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
